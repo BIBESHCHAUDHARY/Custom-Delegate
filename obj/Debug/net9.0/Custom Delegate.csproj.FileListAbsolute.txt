@@ -1,0 +1,14 @@
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Custom Delegate /bin/Debug/net9.0/Custom Delegate
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Custom Delegate /bin/Debug/net9.0/Custom Delegate.deps.json
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Custom Delegate /bin/Debug/net9.0/Custom Delegate.runtimeconfig.json
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Custom Delegate /bin/Debug/net9.0/Custom Delegate.dll
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Custom Delegate /bin/Debug/net9.0/Custom Delegate.pdb
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Custom Delegate /obj/Debug/net9.0/Custom Delegate.GeneratedMSBuildEditorConfig.editorconfig
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Custom Delegate /obj/Debug/net9.0/Custom Delegate.AssemblyInfoInputs.cache
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Custom Delegate /obj/Debug/net9.0/Custom Delegate.AssemblyInfo.cs
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Custom Delegate /obj/Debug/net9.0/Custom Delegate.csproj.CoreCompileInputs.cache
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Custom Delegate /obj/Debug/net9.0/Custom Delegate.dll
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Custom Delegate /obj/Debug/net9.0/refint/Custom Delegate.dll
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Custom Delegate /obj/Debug/net9.0/Custom Delegate.pdb
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Custom Delegate /obj/Debug/net9.0/Custom Delegate.genruntimeconfig.cache
+/Applications/23049215 Bibesh Chaudhar/untitled folder/FYP PROPSAL/docs/Custom Delegate /obj/Debug/net9.0/ref/Custom Delegate.dll
